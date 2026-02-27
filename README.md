@@ -151,7 +151,7 @@ The tool comes with ten feeds already set up — five AI/productivity newsletter
 |------|-----------|-------|
 | [The National Archives Blog](https://www.nationalarchives.gov.uk/blogs/) | The National Archives (UK) | Document releases, research guides, collection highlights |
 | [Pieces of History](https://prologue.blogs.archives.gov/) | U.S. National Archives (NARA) | Stories behind documents and collections |
-| [Library of Congress Blogs](https://blogs.loc.gov/) | Library of Congress | New digitised collections, exhibitions, research tools |
+| [Library of Congress — Bibliomania](https://blogs.loc.gov/bibliomania/) | Library of Congress | Rare books, special collections, and treasures |
 | [Internet Archive Blog](https://blog.archive.org/) | Internet Archive | Open access, digitisation, digital preservation |
 | [Arquivos DGLAB](https://arquivos.dglab.gov.pt/noticias/) | DGLAB Portugal | Torre do Tombo, district archives, Information Science (Portuguese) |
 
@@ -166,6 +166,8 @@ These are not pre-configured but work well with the RSS Reader. Add them by aski
 | Smithsonian Magazine — History | `https://www.smithsonianmag.com/rss/history/` | Public history journalism |
 | British Museum Blog | `https://blog.britishmuseum.org/feed/` | Object-focused posts, global collections |
 | National Security Archive | `https://nsarchive.gwu.edu/feed` | Declassified documents, FOIA, Cold War, intelligence |
+| LOC — In Custodia Legis | `https://blogs.loc.gov/law/feed/` | Legal history, international law, legislative research |
+| LOC — Folklife Today | `https://blogs.loc.gov/folklife/feed/` | Oral history, ethnography, cultural traditions |
 
 ---
 
