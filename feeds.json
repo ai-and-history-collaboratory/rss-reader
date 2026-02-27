@@ -1,0 +1,86 @@
+{
+    "_comment": "RSS Feed Reader MCP Server — Feed Configuration v2.0 (27 Feb 2026)",
+    "_instructions": "Add feeds here. Each key is a short name you'll use in tool calls. Tags let you query groups of feeds. Platform is auto-detected but can be set manually: substack, wordpress, ghost, medium, or generic.",
+    "feeds": {
+        "generativelives": {
+            "url": "https://generativelives.substack.com/feed",
+            "title": "Generative Lives",
+            "author": "Colin Greenstreet",
+            "description": "AI for historical and archival research",
+            "tags": ["history", "ai-tools", "ottoman"],
+            "platform": "substack"
+        },
+        "generativehistory": {
+            "url": "https://generativehistory.substack.com/feed",
+            "title": "Generative History",
+            "author": "Mark Humphries",
+            "description": "Generative AI in historical teaching and research",
+            "tags": ["history", "ai-tools"],
+            "platform": "substack"
+        },
+        "oneusefulthing": {
+            "url": "https://www.oneusefulthing.org/feed",
+            "title": "One Useful Thing",
+            "author": "Ethan Mollick",
+            "description": "Implications of AI for work, education, and life",
+            "tags": ["ai-tools", "productivity", "education"],
+            "platform": "substack"
+        },
+        "latentspace": {
+            "url": "https://www.latent.space/feed",
+            "title": "Latent Space",
+            "author": "Swyx & Alessio",
+            "description": "AI Engineering — agents, devtools, infra, open source models",
+            "tags": ["ai-engineering", "mcp", "infrastructure"],
+            "platform": "substack"
+        },
+        "fortelabs": {
+            "url": "https://fortelabs.com/feed/",
+            "title": "Forte Labs",
+            "author": "Tiago Forte",
+            "description": "Building a Second Brain — productivity and knowledge management",
+            "tags": ["productivity", "knowledge-management"],
+            "platform": "wordpress"
+        },
+        "tna-uk": {
+            "url": "https://www.nationalarchives.gov.uk/blogs/feed/",
+            "title": "The National Archives (UK) Blog",
+            "author": "The National Archives",
+            "description": "Document releases, research guides, collection highlights, and record-keeping policy from the UK National Archives",
+            "tags": ["archives", "uk", "history"],
+            "platform": "wordpress"
+        },
+        "nara-prologue": {
+            "url": "https://prologue.blogs.archives.gov/feed/",
+            "title": "Pieces of History",
+            "author": "U.S. National Archives (NARA)",
+            "description": "Stories behind documents and collections at the U.S. National Archives",
+            "tags": ["archives", "us", "history"],
+            "platform": "wordpress"
+        },
+        "loc-blogs": {
+            "url": "https://blogs.loc.gov/feed/",
+            "title": "Library of Congress Blogs",
+            "author": "Library of Congress",
+            "description": "New digitised collections, exhibitions, research tools, and events from the Library of Congress",
+            "tags": ["libraries", "us", "history"],
+            "platform": "wordpress"
+        },
+        "internet-archive": {
+            "url": "https://blog.archive.org/feed/",
+            "title": "Internet Archive Blog",
+            "author": "Internet Archive",
+            "description": "Open access, digitisation, digital preservation, and the future of libraries",
+            "tags": ["digital-infrastructure", "libraries", "open-access"],
+            "platform": "wordpress"
+        },
+        "dglab-portugal": {
+            "url": "https://arquivos.dglab.gov.pt/noticias/feed/",
+            "title": "Arquivos DGLAB",
+            "author": "DGLAB Portugal",
+            "description": "News from the Portuguese Directorate-General for Books, Archives and Libraries — Torre do Tombo, district archives, Information Science conferences",
+            "tags": ["archives", "portugal", "history"],
+            "platform": "wordpress"
+        }
+    }
+}

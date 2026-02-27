@@ -1,0 +1,14 @@
+# RSS Reader MCP Server v2.0 — Dependencies
+# Install with: pip install -r requirements.txt
+
+# MCP Python SDK with CLI tools
+mcp[cli]>=1.0.0
+
+# RSS/Atom feed parser
+feedparser>=6.0.0
+
+# Async HTTP client
+httpx>=0.27.0
+
+# Data validation (required by FastMCP)
+pydantic>=2.0.0
