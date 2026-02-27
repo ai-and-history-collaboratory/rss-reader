@@ -43,12 +43,11 @@
             "platform": "wordpress"
         },
         "tna-uk": {
-            "url": "https://www.nationalarchives.gov.uk/blogs/feed/",
+            "url": "https://www.nationalarchives.gov.uk/feeds/blogs.xml",
             "title": "The National Archives (UK) Blog",
             "author": "The National Archives",
             "description": "Document releases, research guides, collection highlights, and record-keeping policy from the UK National Archives",
-            "tags": ["archives", "uk", "history"],
-            "platform": "wordpress"
+            "tags": ["archives", "uk", "history"]
         },
         "nara-prologue": {
             "url": "https://prologue.blogs.archives.gov/feed/",
@@ -59,10 +58,10 @@
             "platform": "wordpress"
         },
         "loc-blogs": {
-            "url": "https://blogs.loc.gov/feed/",
-            "title": "Library of Congress Blogs",
+            "url": "https://blogs.loc.gov/bibliomania/feed/",
+            "title": "Library of Congress — Bibliomania",
             "author": "Library of Congress",
-            "description": "New digitised collections, exhibitions, research tools, and events from the Library of Congress",
+            "description": "Rare books, special collections, and treasures from the Library of Congress",
             "tags": ["libraries", "us", "history"],
             "platform": "wordpress"
         },
