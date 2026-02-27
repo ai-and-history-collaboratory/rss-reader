@@ -163,13 +163,13 @@ These are not pre-configured but work well with the RSS Reader. Add them by aski
 
 | Feed | URL | Focus |
 |------|-----|-------|
-| NARA — The Unwritten Record | `https://unwritten-record.blogs.archives.gov/feed/` | Photographs, films, maps, sound recordings |
+| NARA - The Unwritten Record | `https://unwritten-record.blogs.archives.gov/feed/` | Photographs, films, maps, sound recordings |
 | National Library of Scotland | `https://blog.nls.uk/feed/` | Digitisation, manuscripts, maps, Scottish history |
-| Smithsonian Magazine — History | `https://www.smithsonianmag.com/rss/history/` | Public history journalism |
+| Smithsonian Magazine - History | `https://www.smithsonianmag.com/rss/history/` | Public history journalism |
 | British Museum Blog | `https://blog.britishmuseum.org/feed/` | Object-focused posts, global collections |
 | National Security Archive | `https://nsarchive.gwu.edu/feed` | Declassified documents, FOIA, Cold War, intelligence |
-| LOC — In Custodia Legis | `https://blogs.loc.gov/law/feed/` | Legal history, international law, legislative research |
-| LOC — Folklife Today | `https://blogs.loc.gov/folklife/feed/` | Oral history, ethnography, cultural traditions |
+| LOC - In Custodia Legis | `https://blogs.loc.gov/law/feed/` | Legal history, international law, legislative research |
+| LOC - Folklife Today | `https://blogs.loc.gov/folklife/feed/` | Oral history, ethnography, cultural traditions |
 
 ---
 
