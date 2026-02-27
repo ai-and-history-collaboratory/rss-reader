@@ -16,9 +16,11 @@ Once installed, you can say things like this to Claude:
 
 > *"Search my history newsletters for articles about handwriting recognition"*
 
+> *"Show me recent posts from the archive feeds"
+
 > *"Get me the full text of Colin's article about the Ottoman Archive"*
 
-> *"Add Mark Humphries' Generative History Substack to my feeds"*
+> *"Add Dan Cohen's Humane Ingenuity newsletter at https://buttondown.com/dancohen/rss"*
 
 Claude will search across your configured newsletters, show you results with excerpts, and retrieve full articles — all within the conversation. No copying and pasting from browser tabs.
 
@@ -151,7 +153,7 @@ The tool comes with ten feeds already set up — five AI/productivity newsletter
 |------|-----------|-------|
 | [The National Archives Blog](https://www.nationalarchives.gov.uk/blogs/) | The National Archives (UK) | Document releases, research guides, collection highlights |
 | [Pieces of History](https://prologue.blogs.archives.gov/) | U.S. National Archives (NARA) | Stories behind documents and collections |
-| [Library of Congress — Bibliomania](https://blogs.loc.gov/bibliomania/) | Library of Congress | Rare books, special collections, and treasures |
+| [Library of Congress - Bibliomania](https://blogs.loc.gov/bibliomania/) | Library of Congress | Rare books, special collections, and treasures |
 | [Internet Archive Blog](https://blog.archive.org/) | Internet Archive | Open access, digitisation, digital preservation |
 | [Arquivos DGLAB](https://arquivos.dglab.gov.pt/noticias/) | DGLAB Portugal | Torre do Tombo, district archives, Information Science (Portuguese) |
 
